@@ -1,0 +1,6 @@
+{
+  "name": "SKYDRIFT",
+  "description": "A cinematic 3D browser flight game with adaptive flight physics, procedural archipelago world, missions, ghost racing, and NOVA AI co-pilot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
